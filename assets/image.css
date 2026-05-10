@@ -1,0 +1,9 @@
+div {
+    height : 400px;
+    width : 200px;
+    background-color: #7aa874;
+    margin: 10px auto;
+    background-image:url("nature.jpg.avif");
+    background-size: cover;
+
+}
